@@ -4,7 +4,7 @@
 
 # ==================================================
 
-# Project: [https://github.com/nawgsoft/afsim-skill](https://github.com/nawgsoft/afsim-skill)
+# Project: https://github.com/qingzhoupro/afsim-skill
 
 # =============================================================================
 
@@ -69,15 +69,21 @@ You will see the command list and quick start guide.
 
 ---
 
+## License
+
+This project is open source under the [MIT License](LICENSE.md). Commercial use is welcome.
+
+---
+
 ## About
 
-AFSIM-SKILL is developed by **HaiKong BingQi (海空兵棋 )**, specializing in AI-assisted development for Command series and AFSIM wargaming tools.
+AFSIM-SKILL is developed by **HaiKong BingQi (海空兵棋 / NAVGAME)**, specializing in AI-assisted development for Command series and AFSIM wargaming tools.
 
 Related projects:
 
 - CMO-HKBQSKILL — Command Lua code generation
 
-**Follow our WeChat Official Account: 海空兵棋** for the latest wargaming tutorials, AFSIM tips, and AI-assisted development case studies.
+**Follow our WeChat Official Account: 海空兵棋（NAVGAME)** for the latest wargaming tutorials, AFSIM tips, and AI-assisted development case studies.
 
 Join our **知识星球** for in-depth discussions with wargaming enthusiasts across China.
 
@@ -103,4 +109,5 @@ Join our **知识星球** for in-depth discussions with wargaming enthusiasts ac
 
 ---
 
-*© 海空兵棋与AI公众号*
+
+*Licensed under MIT · [海空兵棋](http://www.nawgsoft.com)*

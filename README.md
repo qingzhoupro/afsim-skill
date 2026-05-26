@@ -161,6 +161,12 @@ AFSIM-SKILL 由**海空兵棋**整理开发，参考了 AFSIM 官方文档和大
 
 ---
 
+## 许可证
+
+本项目采用 [MIT License](LICENSE.md) 开源，欢迎商用。
+
+---
+
 ## 更新日志
 
 ### 2026-05-26 | v1.0.2
@@ -191,4 +197,5 @@ AFSIM-SKILL 由**海空兵棋**整理开发，参考了 AFSIM 官方文档和大
 
 ---
 
-*© 海空兵棋与AI公众号*
+
+*Licensed under MIT · [海空兵棋](http://www.nawgsoft.com)*
